@@ -6,7 +6,7 @@ permalink: /3_publications/
 
 ## 2027
 
-- Zhang, Y., **Lu, H.**, Yang, Y., Cui, J., Liu, X., Ma, P., Zhong, W., Zhao, Y. (2027). Beyond Reconstruction Loss: Cross-Window Consensus Selection for Neural SERS Analyte-Spectrum Recovery, _Analytical Chemistry_, accepted.
+- Zhang, Y., Lu, H., Yang, Y., Cui, J., Liu, X., Ma, P., Zhong, W., Zhao, Y. (2027). Beyond Reconstruction Loss: Cross-Window Consensus Selection for Neural SERS Analyte-Spectrum Recovery, _Analytical Chemistry_, accepted.
 
 - Du, C., Xue, D., Yang, B., Ma, P., Zhong, W., Meng, C. (2027). Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport, _AAAI 2027 Conference Submission_.
 
